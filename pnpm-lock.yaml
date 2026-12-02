@@ -7,7 +7,7 @@ specifiers:
   '@emotion/react': 11.10.5
   '@emotion/styled': 11.10.5
   '@next-auth/prisma-adapter': 1.0.5
-  '@next/env': 13.1.6
+  '@next/env': 13.5.11
   '@prisma/client': 4.8.1
   '@tanstack/react-query': 4.23.0
   '@trpc/client': 10.7.0
@@ -55,7 +55,7 @@ dependencies:
   '@emotion/react': 11.10.5_kzbn2opkn2327fwg5yzwzya5o4
   '@emotion/styled': 11.10.5_qvatmowesywn4ye42qoh247szu
   '@next-auth/prisma-adapter': 1.0.5_3rvhkq2opx34yasxkt6tgjhvhq
-  '@next/env': 13.1.6
+  '@next/env': 13.5.11
   '@prisma/client': 4.8.1_prisma@4.8.1
   '@tanstack/react-query': 4.23.0_biqbaboplfbrettd7655fr4n2y
   '@trpc/client': 10.7.0_@trpc+server@10.7.0
@@ -68,7 +68,7 @@ dependencies:
   framer-motion: 8.1.7_biqbaboplfbrettd7655fr4n2y
   next: 13.1.1_biqbaboplfbrettd7655fr4n2y
   next-auth: 4.19.0_mibeyvivfhhmvvbkd4wwrgzcom
-  next-sitemap: 3.1.44_2eehqxiynjxmribrtnpfh7bkly
+  next-sitemap: 3.1.44_zxdnxod7gl2uowahkg3rq6s7wq
   nodemailer: 6.8.0
   react: 18.2.0
   react-device-detect: 2.2.2_biqbaboplfbrettd7655fr4n2y
@@ -1659,8 +1659,8 @@ packages:
     resolution: {integrity: sha512-vFMyXtPjSAiOXOywMojxfKIqE3VWN5RCAx+tT3AS3pcKjMLFTCJFUWsKv8hC+87Z1F4W3r68qTwDFZIFmd5Xkw==}
     dev: false
 
-  /@next/env/13.1.6:
-    resolution: {integrity: sha512-s+W9Fdqh5MFk6ECrbnVmmAOwxKQuhGMT7xXHrkYIBMBcTiOqNWhv5KbJIboKR5STXxNXl32hllnvKaffzFaWQg==}
+  /@next/env/13.5.11:
+    resolution: {integrity: sha512-fbb2C7HChgM7CemdCY+y3N1n8pcTKdqtQLbC7/EQtPdLvlMUT9JX/dBYl8MMZAtYG4uVMyPFHXckb68q/NRwqg==}
     dev: false
 
   /@next/eslint-plugin-next/13.1.1:
@@ -4328,7 +4328,7 @@ packages:
       uuid: 8.3.2
     dev: false
 
-  /next-sitemap/3.1.44_2eehqxiynjxmribrtnpfh7bkly:
+  /next-sitemap/3.1.44_zxdnxod7gl2uowahkg3rq6s7wq:
     resolution: {integrity: sha512-dg+qGfOpQemAb+LGShJmaJHyuf36rVqsIbkCBt0ldu10sAx+eMowVx6DzEtf2HoIIGWc7J+kfy//YsBCPdj47Q==}
     engines: {node: '>=14.18'}
     hasBin: true
@@ -4337,7 +4337,7 @@ packages:
       next: '*'
     dependencies:
       '@corex/deepmerge': 4.0.29
-      '@next/env': 13.1.6
+      '@next/env': 13.5.11
       minimist: 1.2.7
       next: 13.1.1_biqbaboplfbrettd7655fr4n2y
     dev: false
